@@ -1,14 +1,21 @@
 # Quizzy
 
-Quizzy is a modern, minimal, and visually appealing quiz application built with React and Vite. It provides a seamless quiz-taking experience, tracks user progress, and visualizes past scores with interactive graphs. The UI is designed for clarity, accessibility, and a professional look suitable for corporate or educational use.
+**Live Demo:** https://quizzy-neon-beta.vercel.app/
 
-## Features
-- Email-based quiz access and progress tracking
-- Timed quizzes with auto-submit on timeout
-- Instant feedback and detailed analysis per question
-- Past scores graph (per user/email) with smooth, modern visuals
-- Responsive, accessible, and professional UI
-- Data persistence via localStorage
+## 📋 Overview
+Quizzy is a responsive, single-page application (SPA) built to evaluate user knowledge through a timed assessment. 
+
+The application fetches data from the OpenTDB API, manages complex session state (timer, visited questions, attempted answers), and persists user progress using a custom storage engine. Beyond the core requirements, this project implements a custom visual analytics engine to track performance history.
+
+### Key Features
+* **User Identification:** Email-based entry to track unique user sessions.
+* **Timed Assessment:** 30-minute strict countdown with auto-submission.
+* **Smart Navigation:**
+    * "Jump-to" functionality for any question.
+    * **Overview Panel:** Visual indicators for *Visited* (Eye icon) vs. *Attempted* (Checkmark) questions.
+* **Result Analysis:** Detailed report comparing user choices vs. correct answers.
+* **Data Persistence:** Browser LocalStorage ensures progress isn't lost on refresh.
+* **Performance Graph (Bonus):** A custom-built HTML5 Canvas graph to visualize past scores.
 
 ## Tech Stack
 - **Frontend:** React (with hooks), Vite
