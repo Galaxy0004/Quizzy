@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+:root {
+  --primary: #6c5ce7;       /* Deep Purple */
+  --accent-green: #00b894;  /* Success Green */
+  --accent-purple: #a29bfe; /* Visited Purple */
+  --dark: #2d3436;
+  --light-grey: #f5f6fa;
+  --white: #ffffff;
+  --border: 2px solid #2d3436;
+  --shadow: 5px 5px 0px #2d3436;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e3e6f0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--dark);
+}
+
+#root { width: 100%; max-width: 800px; padding: 20px; }
+
+/* Global Box Style */
+.quiz-card {
+  background: var(--white);
+  border: var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 40px;
+  width: 100%;
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Typography */
+h2 { margin-top: 0; font-weight: 800; color: var(--dark); }
+
+/* Buttons */
+button {
+  border: var(--border);
+  background: white;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 2px 2px 0px var(--dark);
+}
+button:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--dark);
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }

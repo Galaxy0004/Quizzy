@@ -1,0 +1,68 @@
+:root{
+  --bg: #f6f7fb;
+  --card-bg: #fffafd;
+  --muted: #7b7b93;
+  --primary: #b4e0fe;
+  --text: #4b4b5e;
+  --success: #6fd6ad;
+  --danger: #f7a3a3;
+  --border: #e6e6f0;
+}
+
+.page-center{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--bg);
+  padding:20px;
+}
+
+.quiz-card{
+  border:1.5px solid var(--border);
+  border-radius:18px;
+  background:var(--card-bg);
+  overflow:hidden;
+}
+
+.quiz-card--small{ max-width:400px; width:100%; padding:0; }
+.quiz-card--large{ max-width:700px; width:100%; padding:32px; min-height:70vh; border-radius:16px; box-shadow:none; }
+
+.card-header{ background:var(--primary); padding:32px 20px 18px 20px; border-bottom:1px solid var(--border); text-align:center; }
+.card-header .emoji{ font-size:2.5rem; margin-bottom:8px; }
+.card-header h1{ margin:0; color:var(--text); font-size:2rem; font-weight:600; letter-spacing:1px; }
+
+.card-body{ padding:40px 30px 32px 30px; background:var(--bg); display:flex; flex-direction:column; gap:20px; }
+
+.label{ display:block; font-weight:500; font-size:0.93rem; margin-bottom:8px; color:var(--muted); text-transform:uppercase; }
+.input{ width:100%; padding:15px; border-radius:10px; border:1.5px solid #c3c7e6; font-size:1rem; outline:none; background:#f9fbff; }
+.input.error{ border-color:#ff7b7b; }
+.error-text{ color:#d63031; font-size:0.9rem; margin-top:8px; }
+
+.btn{ width:100%; padding:14px; font-size:1.08rem; font-weight:500; border-radius:8px; border:none; transition:background .2s; }
+.btn--primary{ background:var(--primary); color:var(--text); cursor:pointer; }
+.btn--disabled{ background:#dfe9f4; color:var(--text); cursor:not-allowed; }
+
+.report-summary{ text-align:center; background:#eaf4fb; border-radius:14px; padding:18px 10px; margin-bottom:32px; }
+.report-title{ margin:0 0 10px 0; font-size:1.7rem; font-weight:500; color:var(--text); letter-spacing:0.5px; }
+.summary-row{ display:flex; justify-content:center; gap:30px; align-items:center; }
+.summary-label{ display:block; font-size:0.83rem; font-weight:400; color:var(--muted); }
+.summary-value{ font-size:1.5rem; font-weight:400; color:var(--text); }
+
+.report-section-title{ border-bottom:1.5px solid #b4e0fe; padding-bottom:10px; margin-bottom:30px; font-weight:400; font-size:1.15rem; color:var(--text); }
+
+.questions{ display:flex; flex-direction:column; gap:30px; }
+.question-card{ border:1.5px solid var(--border); border-radius:12px; overflow:hidden; background:#f6f7fb; }
+.question-header{ background:#eaf4fb; border-bottom:1.5px solid #b4e0fe; padding:15px 20px; }
+.question-number{ font-weight:500; color:var(--muted); margin-right:10px; font-size:1.05rem; }
+.question-text{ font-weight:400; font-size:1.05rem; color:var(--text); }
+
+.answer-grid{ padding:20px; display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.answer-box{ border-radius:8px; padding:15px; }
+.answer-label{ font-size:0.75rem; font-weight:800; color:#636e72; margin-bottom:5px; text-transform:uppercase; }
+.answer-text{ font-weight:400; font-size:1rem; color:var(--text); }
+
+.success{ background:#eafaf3; border:1.5px solid #c7f5df; color:var(--success); }
+.fail{ background:#fff7f6; border:1.5px solid #ffd6d6; color:var(--danger); }
+
+.retakes{ margin-top:40px; }

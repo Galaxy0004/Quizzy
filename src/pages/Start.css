@@ -1,0 +1,5 @@
+.card-header h1{ font-size:2rem }
+.card-header .emoji{ font-size:2.5rem }
+
+/* small page tweaks */
+.quiz-card--small{ border-radius:18px }

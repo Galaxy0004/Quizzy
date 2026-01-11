@@ -1,0 +1,105 @@
+/* Start.module.css - pastel minimal corporate style */
+
+.pageWrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f6f7fb;
+}
+
+.quizCard {
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1.5px solid #e6e6f0;
+  border-radius: 18px;
+  background: #fffafd;
+}
+
+.header {
+  background: #b4e0fe;
+  padding: 32px 20px 18px 20px;
+  border-bottom: 1px solid #e6e6f0;
+  text-align: center;
+}
+
+.headerIcon {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.title {
+  margin: 0;
+  color: #4b4b5e;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  color: #4b4b5e;
+  margin: 10px 0 0 0;
+  font-weight: 400;
+}
+
+.formSection {
+  padding: 40px 30px 32px 30px;
+  background: #f6f7fb;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.label {
+  display: block;
+  font-weight: 500;
+  font-size: 0.93rem;
+  margin-bottom: 8px;
+  color: #7b7b93;
+  text-transform: uppercase;
+}
+
+.input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1.5px solid #c3c7e6;
+  font-size: 1rem;
+  outline: none;
+  background: #f9fbff;
+  transition: border 0.2s;
+}
+.inputError {
+  border: 1.5px solid #ff7b7b;
+}
+
+.error {
+  color: #d63031;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.button {
+  width: 100%;
+  background: #b4e0fe;
+  color: #4b4b5e;
+  padding: 14px;
+  font-size: 1.08rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  margin-top: 10px;
+  box-shadow: none;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+.button:disabled {
+  background: #dfe9f4;
+  cursor: not-allowed;
+}

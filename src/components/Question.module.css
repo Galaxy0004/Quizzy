@@ -1,0 +1,32 @@
+/* Question.module.css - pastel minimal corporate style */
+
+.question {
+  font-size: 1.15rem;
+  font-weight: 400;
+  margin-bottom: 18px;
+  color: #4b4b5e;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.option {
+  padding: 13px 18px;
+  border: 1.5px solid #e6e6f0;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #fffafd;
+  color: #7b7b93;
+  font-weight: 400;
+  box-shadow: none;
+  transition: all 0.2s;
+}
+.option.selected {
+  border: 1.5px solid #b4e0fe;
+  background: #b4e0fe;
+  color: #4b4b5e;
+  transform: scale(0.98);
+}
